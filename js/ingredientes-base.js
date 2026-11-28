@@ -88,6 +88,8 @@ export const ING_BASE = [
     nota:"Leite vegetal (sem lactose): gordura 1,5, açúcares 1,5 (1 adicionado), proteína 1,8, fibra 1,1 por 100 ml. Rótulo em ml, tratado como g. Outros = proteína + fibra + carboidrato restante + minerais; açúcar tratado como sacarose."},
   {id:"cocoPoWeNutri", nome:"Leite de coco em pó WeNutri", cats:["vegetal"], gord:36, ac:{malto:30, sacarose:4}, outros:28,
     nota:"60% coco + 40% maltodextrina e amido modificado (E1450), proporção não informada. Estimativa: ~30 de maltodextrina e ~10 de amido. Toda a gordura (36) vem do coco; ~4 de sacarose do coco. Outros = amido + fibras e carboidratos do coco + proteína. ~2% de umidade. Rótulo por 100 g: gordura 36, carboidratos 59, proteína 1, fibra 3."},
+  {id:"trufaMieszko", nome:"Trufa de chocolate Mieszko", longo:"Trufas de chocolate cobertas com cacau em pó Mieszko", cats:["cacau"], gord:43, soro:2, ac:{sacarose:33}, outros:21,
+    nota:"Rótulo por 100 g: gordura 43 (35 saturada, de palma), açúcares 34 (33 adicionados), carboidratos 43, proteína 5,3, fibra 5,4. Ingredientes: gordura de palma, açúcar, cacau em pó (~9,6%), soro de leite, lecitina. Soro estimado em ~2 (traz o açúcar restante, lactose). Outros = cacau sem gordura, fibra, proteína. ~1% de umidade. Gordura de palma é dura: deixa a massa mais firme."},
   {id:"estab", nome:"Estabilizante (liga)", outros:100, estab:true, longo:"Estabilizante (liga pronta)",
     nota:"Siga o fornecedor: a liga define a temperatura de hidratação e a dose."},
   {id:"guar", nome:"Goma guar", outros:100, estab:true,
